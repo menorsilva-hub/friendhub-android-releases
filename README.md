@@ -2,6 +2,8 @@
 
 APKs para a equipe testar o FriendHub no celular com a mesma conta usada no Windows e na Web.
 
+**[Página de download](https://menorsilva-hub.github.io/friendhub-android-releases/)**
+
 **[Ver versões e baixar o APK](https://github.com/menorsilva-hub/friendhub-android-releases/releases)**
 
 1. Abra a página da versão no celular e baixe o arquivo `.apk` em **Assets**.
